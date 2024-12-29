@@ -15,7 +15,6 @@ Bienvenue dans le guide de démarrage utilisateur. Ce guide vous aidera à prend
     - [Analyser le taux d'occupation des salles](#analyser-le-taux-doccupation-des-salles)
 4. [Utilisation](#utilisation)
 5. [Notes](#notes)
-6. [Auteurs](#auteurs)
 
 ## Installation
 1. Cloner le dépôt :
