@@ -1,0 +1,1 @@
+Cette page est consacrée au guide utilisateur.
