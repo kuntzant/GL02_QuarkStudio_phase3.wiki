@@ -84,7 +84,7 @@ Sélectionnez l'option `[6]` pour vérifier les conflits d'emploi du temps. L'ap
 Sélectionnez l'option `[7]` pour analyser le taux d'occupation des salles. L'application générera des statistiques sur l'utilisation des salles et vous permettra de classer les salles par taux d'occupation ou capacité.
 
 ## Utilisation
-Après avoir sélectionné une option dans le menu principal, suivez les invites pour entrer les informations requises. Une fois l'opération terminée, il vous sera demandé si vous souhaitez effectuer une autre action. Entrez `O` / `OUI` ou `Y` / `YES` pour continuer, ou `N` / `NON` / `NO` pour arrêter le programme.
+Après avoir sélectionné une option dans le menu principal, suivez les invites pour entrer les informations requises. Une fois l'opération terminée, il vous sera demandé si vous souhaitez effectuer une autre action. Entrez `O` / `OUI` / `Y` / `YES` pour continuer, ou `N` / `NON` / `NO` pour arrêter le programme.
 
 ## Notes
 - Les horaires de fonctionnement sont considérés entre 8h00 et 20h00.
