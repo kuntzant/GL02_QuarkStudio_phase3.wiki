@@ -5,6 +5,9 @@ Bienvenue dans le guide destiné aux développeurs pour l'évolution et la maint
 ## Tables de matières
 1. [Organisation Générale](#organisation-générale)
 2. [Organisation des fichiers fonctionnalités](#organisation-des-fichiers-fonctionnalités)
+3. [Autres fichiers](#autres-fichiers)
+4. [Modules](#modules)
+5. [Cahier de recettes](#cahier-de-recettes)
 
 ## Organisation Générale
 Ce logiciel s'organise en différents dossiers contenant chacun un type de fichiers en particulier.
@@ -37,3 +40,19 @@ Les noms de base de ces fichiers sont:
 * roomOccupancyRate correspondant à la fonctionnalité 6 qui permet d'analyser le taux d'occupation des salles
 * scheduleConflictCheck correspondant à la fonctionnalité 7 qui permet de voir les conflits d'emploi du temps au sein des données
   
+Si rien n'est ajouté au nom de ces fichiers alors il s'agit de ceux gérant l'affichage dans la console.
+
+Si leur nom est suivi du mot "Logic" alors il s'agit de ceux traitant les données nécessaires à cette fonctionnalité.
+
+Si leur nom est suivi de "Test.spec" alors il s'agit des fichiers réalisant les tests unitaires des fonctions du type de fichier "Logic" associé.
+  
+## Autres fichiers
+D'autres fichiers importants au bon fonctionnement de l'application sont les fichiers "parser.js" et "controller.js" qui forment à eux deux le parseur des données présentes dans le fichier data et les rendent utilisables pour les fichiers dans le dossier "logic". Ils sont présents dans le dossier "src" de l'application
+
+Le fichier "App.js" est le fichier traitant l'affichage du menu de l'application et permettant l'accès aux diverses fonctionnalités du logiciel.
+
+## Modules
+Ce logiciel utilise les modules Node.js "colors", "vega", "vega-lite" et "jasmine". Veillez à ne pas importez d'autres modules offrant les mêmes fonctionnalités dans le cadre de la maintenance et de l'évolution du logiciel.
+
+## Cahier de recettes
+[Disponible ici](https://docs.google.com/document/d/1Upp7Rm8CYBxvOc-IZXgoeEHPexAzN5IkC7FFza5xY0I/edit?tab=t.0)
