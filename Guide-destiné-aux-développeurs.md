@@ -8,6 +8,7 @@ Bienvenue dans le guide destiné aux développeurs pour l'évolution et la maint
 3. [Autres fichiers](#autres-fichiers)
 4. [Modules](#modules)
 5. [Cahier de recettes](#cahier-de-recettes)
+6. [Pistes d'évolution](#pistes-d'évolution)
 
 ## Organisation Générale
 Ce logiciel s'organise en différents dossiers contenant chacun un type de fichiers en particulier.
@@ -56,3 +57,8 @@ Ce logiciel utilise les modules Node.js "colors", "vega", "vega-lite" et "jasmin
 
 ## Cahier de recettes
 [Disponible ici](https://docs.google.com/document/d/1Upp7Rm8CYBxvOc-IZXgoeEHPexAzN5IkC7FFza5xY0I/edit?tab=t.0)
+
+## Pistes d'évolution
+N'hésitez pas à consulter l'onglet Issues du Github pour consulter les différentes propositions d'amélioration du logiciel ou pour en proposer vous même.
+
+Une évolution possible serait de proposer aux utilisateurs de changer de langue à tout moment à partir du menu plutôt que d'afficher deux langues en simultané comme c'est le cas actuellement.
