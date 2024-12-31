@@ -29,11 +29,11 @@ Dans les dossiers "spec", "src" et "src/logic" se trouvent des fichiers au nom s
 Le nom de chacun de ces fichiers indique quelle fonctionnalité de l'application y fait appel et son rôle pour celle-ci. 
 
 Les noms de base de ces fichiers sont:
-* ICalExport
-* roomAvailability
-* roomCapacity
-* roomOccupancyRate
-* roomSearch
-* roomTimeAvailability
-* scheduleConflictCheck
+* roomSearch correspondant à la fonctionnalité 1 qui permet de savoir quelles salles sont associées à un cours 
+* roomCapacity correspondant à la fonctionnalité 2 qui permet de savoir le nombres de places dans une salle
+* roomAvailability correspondant à la fonctionnalité 3 qui permet de savoir quand une salle est disponible
+* roomTimeAvailability correspondant à la fonctionnalité 4 qui permet de savoir quelle salles sont disponibles sur une plage de temps donnée
+* ICalExport correspondant à la fonctionnalité 5 qui permet d'exporter des cours sur un fichier au format ICalendar
+* roomOccupancyRate correspondant à la fonctionnalité 6 qui permet d'analyser le taux d'occupation des salles
+* scheduleConflictCheck correspondant à la fonctionnalité 7 qui permet de voir les conflits d'emploi du temps au sein des données
   
