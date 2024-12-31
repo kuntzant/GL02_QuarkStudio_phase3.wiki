@@ -89,4 +89,4 @@ Après avoir sélectionné une option dans le menu principal, suivez les invites
 ## Notes
 - Les horaires de fonctionnement sont considérés entre 8h00 et 20h00.
 - Les jours sont formatés comme suit : L, MA, ME, J, V, S.
-- Les créneaux horaires doivent être entrés au format hh:mm-hh:mm.
+- Les créneaux horaires doivent être entrés au format hh:mm-hh:mm ou hhhmm-hhhmm.
